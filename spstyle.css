@@ -1,0 +1,127 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+}
+
+#view-cart-btn {
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.products-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.product-card {
+    background-color: black;
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    width: 250px;
+    height:275px;
+}
+
+.product-card h2 {
+    margin-top: 0;
+}
+.product-tumb img {
+    width: 45px; /* Makes the image fit the container width */
+     /* Sets a fixed height for a uniform thumbnail size */
+    object-fit: cover; /* Ensures the image covers the area without stretching */
+}
+  .center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}  
+.product-card select, .product-card button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.product-card button {
+    background-color: #000;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+    .p{
+      text-align:justify;
+      }
+
+/* Modal styles */
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 1; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    background-color: rgba(0,0,0,0.4); 
+}
+    
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto; 
+    padding: 5px;
+    border: 1px solid #888;
+    width: 100%; 
+}
+
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#cart-items li {
+    padding: 1px 0;
+    border-bottom: 1px solid #ddd;
+  }
+#checkout-btn{
+  background-color: #04AA6D;
+  border: none;
+  color: white;
+  padding: 10px 24px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 12px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition-duration: 0.4s;
+}
+button{
+  background-color: #04AA6D;
+  border: none;
+  color: white;
+  padding: 10px 24px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 12px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition-duration: 0.4s;
+}
