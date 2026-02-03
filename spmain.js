@@ -1,4 +1,4 @@
-import {products} from 'https://geocities.ws/ethnictrends/js/spproducts.js'
+import {products} from 'https://github.com/opalhyd-tg26/Scripts/blob/main/spproducts.js'
 document.addEventListener('DOMContentLoaded', () => {
     const productsContainer = document.getElementById('products-container');
     const cartItemsElement = document.getElementById('cart-items');
@@ -179,4 +179,5 @@ localStorage.setItem('cartData', JSON.stringify(cart));
     window.removeFromCart = removeFromCart;
     window.increaseQuantity = increaseQuantity;
     window.decreaseQuantity = decreaseQuantity;
+
 });
